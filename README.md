@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Omar Hosny Badrawy!
+# 👋 Hello, I'm Omar Hosny!
 
 Welcome to my GitHub profile! I'm a passionate Computer Science Graduate with a strong focus on software development, full-stack engineering, and applied machine learning. Here, you’ll find projects that reflect my learning journey and my drive to build impactful, scalable solutions.
 

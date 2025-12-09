@@ -1,72 +1,67 @@
-👋 Hello, I'm Omar Hosny Badrawy!
+# 👋 Hello, I'm Omar Hosny Badrawy!
 
-Welcome to my GitHub profile! I'm a passionate Computer Science Graduate with a strong focus on software development, full-stack engineering, and applied machine learning.
-Here, you’ll find projects that reflect my learning journey and my drive to build impactful, scalable solutions.
+Welcome to my GitHub profile! I'm a passionate Computer Science Graduate with a strong focus on software development, full-stack engineering, and applied machine learning. Here, you’ll find projects that reflect my learning journey and my drive to build impactful, scalable solutions.
 
-🧑‍💻 About Me
+---
+
+## 🧑‍💻 About Me
 
 I’m a detail-oriented developer who enjoys creating seamless user experiences, designing efficient backend systems, and solving complex problems through clean, maintainable code.
 
-My interests include:
+**My interests include:**
 
-🚀 Full-Stack Development
+- 🚀 **Full-Stack Development**
+- 🤖 **Machine Learning & Data Processing**
+- 🧠 **Problem Solving**
+- 🛠️ **System Design & Architecture**
 
-🤖 Machine Learning & Data Processing
+---
 
-🧩 Problem Solving
+## 🎯 Current Focus
 
-🛠️ System Design & Architecture
+I'm currently diving deeper into:
 
-🔭 Current Focus
+- 🌱 **Mastering New Technologies & Frameworks**
+- 📚 **Continuous Learning in AI & Backend Engineering**
+- 🤝 **Collaborative Projects & Open-Source Contributions**
 
-I’m currently diving deeper into:
+---
 
-🌱 Mastering New Technologies & Frameworks
-
-📚 Continuous Learning in AI & Backend Engineering
-
-🤝 Collaborative Projects & Open-Source Contributions
-
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
 I work with a wide range of technologies, including but not limited to:
 
-👨‍💻 Languages
+### 🧩 Languages
+- 🟦 C++
+- 🟨 Java
+- 🟩 C#
+- 🐍 Python
+- 🟧 JavaScript
+- 🔷 TypeScript
+- 🟦 Go (Golang)
 
-🟦 C++
+### 🌐 Web Development
+- **Front-end:** HTML, CSS, Bootstrap, React, Next.js  
+- **Back-end:** Node.js, Express.js, PHP, Spring Boot  
+- **APIs:** RESTful API Development  
 
-🟨 Java
+### 🗄️ Databases
+- 🟢 MongoDB  
+- 🔵 MySQL  
 
-🟩 C#
+### 🤖 AI & Machine Learning
+- Scikit-learn  
+- Pandas  
+- NumPy  
+- Data Preprocessing  
 
-🐍 Python
 
-🟧 JavaScript
+---
 
-🟦 TypeScript
+## 📫 Let’s Connect
 
-🟦 Go (Golang)
 
-🌐 Web Development
+📧 omar2108721@miuegypt.edu.eg  
+🔗 https://linkedin.com/in/omar-hosny-810a22311
 
-Front-end: HTML, CSS, Bootstrap, React, Next.js
 
-Back-end: Node.js, Express.js, PHP, Spring Boot
-
-APIs: RESTful API Development
-
-🗄️ Databases
-
-🟢 MongoDB
-
-🔵 MySQL
-
-🤖 AI & Machine Learning
-
-Scikit-learn
-
-Pandas
-
-NumPy
-
-Data Preprocessing

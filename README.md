@@ -61,7 +61,7 @@ I work with a wide range of technologies, including but not limited to:
 ## 📫 Let’s Connect
 
 
-📧 omar2108721@miuegypt.edu.eg  
-🔗 https://linkedin.com/in/omar-hosny-810a22311
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omar-hosny-810a22311/)
+
 
 

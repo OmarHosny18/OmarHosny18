@@ -1,10 +1,10 @@
-# 👋 Hello, I'm Omar Hosny!
+# Hello, I'm Omar Hosny!
 
 Welcome to my GitHub profile! I'm a passionate Computer Science Graduate with a strong focus on software development, full-stack engineering, and applied machine learning. Here, you’ll find projects that reflect my learning journey and my drive to build impactful, scalable solutions.
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 I’m a detail-oriented developer who enjoys creating seamless user experiences, designing efficient backend systems, and solving complex problems through clean, maintainable code.
 
@@ -17,21 +17,21 @@ I’m a detail-oriented developer who enjoys creating seamless user experiences,
 
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
 I'm currently diving deeper into:
 
-- 🌱 **Mastering New Technologies & Frameworks**
-- 📚 **Continuous Learning in AI & Backend Engineering**
-- 🤝 **Collaborative Projects & Open-Source Contributions**
+-  **Mastering New Technologies & Frameworks**
+-  **Continuous Learning in AI & Backend Engineering**
+-  **Collaborative Projects & Open-Source Contributions**
 
 ---
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 I work with a wide range of technologies, including but not limited to:
 
-### 🧩 Languages
+###  Languages
 - 🟦 C++
 - 🟨 Java
 - 🟩 C#
@@ -40,16 +40,16 @@ I work with a wide range of technologies, including but not limited to:
 - 🔷 TypeScript
 - 🟦 Go (Golang)
 
-### 🌐 Web Development
+### Web Development
 - **Front-end:** HTML, CSS, Bootstrap, React, Next.js  
 - **Back-end:** Node.js, Express.js, PHP, Spring Boot  
 - **APIs:** RESTful API Development  
 
-### 🗄️ Databases
+### Databases
 - 🟢 MongoDB  
 - 🔵 MySQL  
 
-### 🤖 AI & Machine Learning
+### AI & Machine Learning
 - Scikit-learn  
 - Pandas  
 - NumPy  

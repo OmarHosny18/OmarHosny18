@@ -10,10 +10,10 @@ I’m a detail-oriented developer who enjoys creating seamless user experiences,
 
 **My interests include:**
 
-- 🚀 **Full-Stack Development**
-- 🤖 **Machine Learning & Data Processing**
-- 🧠 **Problem Solving**
-- 🛠️ **System Design & Architecture**
+- **Full-Stack Development**
+-  **Machine Learning & Data Processing**
+-  **Problem Solving**
+-  **System Design & Architecture**
 
 ---
 
@@ -32,13 +32,13 @@ I'm currently diving deeper into:
 I work with a wide range of technologies, including but not limited to:
 
 ###  Languages
-- 🟦 C++
-- 🟨 Java
-- 🟩 C#
-- 🐍 Python
-- 🟧 JavaScript
-- 🔷 TypeScript
-- 🟦 Go (Golang)
+- C++
+- Java
+- C#
+- Python
+- JavaScript
+- TypeScript
+- Go (Golang)
 
 ### Web Development
 - **Front-end:** HTML, CSS, Bootstrap, React, Next.js  
@@ -46,8 +46,8 @@ I work with a wide range of technologies, including but not limited to:
 - **APIs:** RESTful API Development  
 
 ### Databases
-- 🟢 MongoDB  
-- 🔵 MySQL  
+- MongoDB  
+- MySQL  
 
 ### AI & Machine Learning
 - Scikit-learn  
